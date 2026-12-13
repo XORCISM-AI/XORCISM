@@ -1,17 +1,17 @@
-# Usersearch.org
+# UserSearch
 
 `usersearch-org` · **import** connector · category **OSINT**
 
-Free social network search Tool: https://usersearch.org/. [SCAFFOLD generated from XORCISM.TOOL #663 by tool_to_connector.py — implement run() in run.py to map Usersearch.org output to the XORCISM findings model {assets, services, cpes, vulns}.]
+Username, email and phone research with premium data sources in one platform. Provider: https://usersearch.com/ — some username searches need no account; full access requires an account and premium data is paid. This connector remains an unimplemented scaffold generated from XORCISM.TOOL #663; live queries and offline imports are not implemented.
 
-**Upstream:** https://usersearch.org/
+**Upstream:** https://usersearch.com/
 
 ## Parameters
 
 | Name | Type | Required | Default | Description |
 |------|------|----------|---------|-------------|
 | `target` | string | no | — | Host, URL or path the tool acts on. When implementing, consider type 'target' or 'url' so the runner enforces the engagement scope. |
-| `file` | file | no | — | Offline mode: a saved Usersearch.org output file to parse instead of running it live. |
+| `file` | file | no | — | Offline mode: a saved UserSearch output file to parse instead of running it live. |
 
 ## How it works
 
@@ -19,7 +19,7 @@ This is an **import** connector. `run.py` exposes `run(params, workdir)` and ret
 
 ## Running it
 
-- **From XORCISM** — open **Connectors**, choose *Usersearch.org*, fill in the parameters and run it (admin only; this creates a job consumed by the Python worker `connectors/runner.py`). Required permission: `connector:usersearch-org`.
+- **From XORCISM** — open **Connectors**, choose *UserSearch*, fill in the parameters and run it (admin only; this creates a job consumed by the Python worker `connectors/runner.py`). Required permission: `connector:usersearch-org`.
 
 ---
 <sub>Generated from [`connector.json`](connector.json) by `connectors/gen_readmes.py`. Edit the manifest (not this file), then regenerate.</sub>

@@ -1,9 +1,9 @@
 {
   "id": "usersearch-org",
-  "name": "Usersearch.org",
+  "name": "UserSearch",
   "type": "import",
   "category": "OSINT",
-  "description": "Free social network search Tool: https://usersearch.org/. [SCAFFOLD generated from XORCISM.TOOL #663 by tool_to_connector.py — implement run() in run.py to map Usersearch.org output to the XORCISM findings model {assets, services, cpes, vulns}.]",
+  "description": "Username, email and phone research with premium data sources in one platform. Provider: https://usersearch.com/ — some username searches need no account; full access requires an account and premium data is paid. This connector remains an unimplemented scaffold generated from XORCISM.TOOL #663; live queries and offline imports are not implemented.",
   "intrusive": false,
   "permission": "connector:usersearch-org",
   "run": "run.py",
@@ -19,7 +19,7 @@
       "name": "file",
       "type": "file",
       "required": false,
-      "help": "Offline mode: a saved Usersearch.org output file to parse instead of running it live."
+      "help": "Offline mode: a saved UserSearch output file to parse instead of running it live."
     }
   ]
 }
